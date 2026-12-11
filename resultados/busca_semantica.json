@@ -1,0 +1,198 @@
+[
+  {
+    "consulta": "déficit fiscal e endividamento do governo",
+    "semantica": [
+      {
+        "posicao": 1,
+        "id": 57,
+        "titulo": "Governo bloqueia R$ 15 bilhões do Orçamento para cumprir meta fiscal",
+        "categoria": "Contas Públicas",
+        "score": 0.8587999939918518
+      },
+      {
+        "posicao": 2,
+        "id": 40,
+        "titulo": "Governo central tem déficit primário de R$ 18,4 bilhões em maio",
+        "categoria": "Contas Públicas",
+        "score": 0.8550999760627747
+      },
+      {
+        "posicao": 3,
+        "id": 39,
+        "titulo": "Projeção de déficit primário para 2025 sobe para 0,7% do PIB, mostra consenso de mercado",
+        "categoria": "Contas Públicas",
+        "score": 0.8521000146865845
+      }
+    ],
+    "lexical_tfidf": [
+      {
+        "posicao": 1,
+        "id": 40,
+        "titulo": "Governo central tem déficit primário de R$ 18,4 bilhões em maio",
+        "categoria": "Contas Públicas",
+        "score": 0.2736
+      },
+      {
+        "posicao": 2,
+        "id": 57,
+        "titulo": "Governo bloqueia R$ 15 bilhões do Orçamento para cumprir meta fiscal",
+        "categoria": "Contas Públicas",
+        "score": 0.2511
+      },
+      {
+        "posicao": 3,
+        "id": 39,
+        "titulo": "Projeção de déficit primário para 2025 sobe para 0,7% do PIB, mostra consenso de mercado",
+        "categoria": "Contas Públicas",
+        "score": 0.2185
+      }
+    ]
+  },
+  {
+    "consulta": "queda da atividade industrial",
+    "semantica": [
+      {
+        "posicao": 1,
+        "id": 48,
+        "titulo": "Produção industrial recua 0,9% em abril e interrompe sequência de altas",
+        "categoria": "Atividade Econômica",
+        "score": 0.8855000138282776
+      },
+      {
+        "posicao": 2,
+        "id": 63,
+        "titulo": "Indústria fecha vagas em dois meses seguidos, mostram dados do Caged",
+        "categoria": "Mercado de Trabalho",
+        "score": 0.8744000196456909
+      },
+      {
+        "posicao": 3,
+        "id": 42,
+        "titulo": "IPA agropecuário recua e reduz pressão sobre os preços ao consumidor",
+        "categoria": NaN,
+        "score": 0.8500999808311462
+      }
+    ],
+    "lexical_tfidf": [
+      {
+        "posicao": 1,
+        "id": 48,
+        "titulo": "Produção industrial recua 0,9% em abril e interrompe sequência de altas",
+        "categoria": "Atividade Econômica",
+        "score": 0.2155
+      },
+      {
+        "posicao": 2,
+        "id": 43,
+        "titulo": "IBC-Br indica expansão de 0,3% da atividade econômica em setembro",
+        "categoria": "Atividade Econômica",
+        "score": 0.1883
+      },
+      {
+        "posicao": 3,
+        "id": 38,
+        "titulo": "Importações de bens de capital caem 5% e refletem juros elevados",
+        "categoria": "Setor Externo e Câmbio",
+        "score": 0.153
+      }
+    ]
+  },
+  {
+    "consulta": "valorização do dólar e impacto nas exportações",
+    "semantica": [
+      {
+        "posicao": 1,
+        "id": 6,
+        "titulo": "Real tem a maior desvalorização entre moedas emergentes em 2024",
+        "categoria": "Setor Externo e Câmbio",
+        "score": 0.8400999903678894
+      },
+      {
+        "posicao": 2,
+        "id": 22,
+        "titulo": "Dólar fecha acima de R$ 5,50 com aversão a risco no exterior",
+        "categoria": NaN,
+        "score": 0.8348000049591064
+      },
+      {
+        "posicao": 3,
+        "id": 24,
+        "titulo": "Balança comercial tem superávit de US$ 8,3 bilhões em agosto",
+        "categoria": "Setor Externo e Câmbio",
+        "score": 0.830299973487854
+      }
+    ],
+    "lexical_tfidf": [
+      {
+        "posicao": 1,
+        "id": 22,
+        "titulo": "Dólar fecha acima de R$ 5,50 com aversão a risco no exterior",
+        "categoria": NaN,
+        "score": 0.2199
+      },
+      {
+        "posicao": 2,
+        "id": 18,
+        "titulo": "Exportações de petróleo batem recorde e ampliam presença do Brasil no mercado global",
+        "categoria": "Setor Externo e Câmbio",
+        "score": 0.1501
+      },
+      {
+        "posicao": 3,
+        "id": 7,
+        "titulo": "Reservas internacionais sobem para US$ 361 bilhões após leilões do Banco Central",
+        "categoria": "Setor Externo e Câmbio",
+        "score": 0.0863
+      }
+    ]
+  },
+  {
+    "consulta": "poder de compra do salário do brasileiro",
+    "semantica": [
+      {
+        "posicao": 1,
+        "id": 49,
+        "titulo": "Rendimento médio real dos trabalhadores atinge o maior valor da série",
+        "categoria": "Mercado de Trabalho",
+        "score": 0.8270000219345093
+      },
+      {
+        "posicao": 2,
+        "id": 29,
+        "titulo": "Número de trabalhadores por aplicativo passa de 1,7 milhão, aponta IBGE",
+        "categoria": NaN,
+        "score": 0.8252999782562256
+      },
+      {
+        "posicao": 3,
+        "id": 7,
+        "titulo": "Reservas internacionais sobem para US$ 361 bilhões após leilões do Banco Central",
+        "categoria": "Setor Externo e Câmbio",
+        "score": 0.8208000063896179
+      }
+    ],
+    "lexical_tfidf": [
+      {
+        "posicao": 1,
+        "id": 17,
+        "titulo": "Gastos com benefícios previdenciários crescem 8,1% e pressionam o teto de gastos",
+        "categoria": "Contas Públicas",
+        "score": 0.1294
+      },
+      {
+        "posicao": 2,
+        "id": 44,
+        "titulo": "Taxa de investimento atinge 17,8% do PIB e acende otimismo sobre a oferta",
+        "categoria": "Atividade Econômica",
+        "score": 0.1148
+      },
+      {
+        "posicao": 3,
+        "id": 7,
+        "titulo": "Reservas internacionais sobem para US$ 361 bilhões após leilões do Banco Central",
+        "categoria": "Setor Externo e Câmbio",
+        "score": 0.112
+      }
+    ]
+  }
+]

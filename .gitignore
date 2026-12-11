@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+embeddings/
+.ipynb_checkpoints/

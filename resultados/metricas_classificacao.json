@@ -1,0 +1,258 @@
+{
+  "validacao": "RepeatedStratifiedKFold(n_splits=4, n_repeats=20, random_state=42)",
+  "n_rotuladas": 48,
+  "n_classes": 6,
+  "candidatos": {
+    "Baseline (classe mais frequente)": {
+      "f1_macro_media": 0.047619047619047616,
+      "f1_macro_dp_folds": 0.0,
+      "f1_macro_dp_repeticoes": 1.3877787807814457e-17,
+      "acuracia_media": 0.16666666666666669,
+      "acuracia_dp_folds": 2.7755575615628914e-17,
+      "f1_macro_min_fold": 0.047619047619047616,
+      "f1_macro_max_fold": 0.047619047619047616
+    },
+    "TF-IDF + Complement Naive Bayes": {
+      "f1_macro_media": 0.7894444444444444,
+      "f1_macro_dp_folds": 0.11042007332270973,
+      "f1_macro_dp_repeticoes": 0.029098465234653606,
+      "acuracia_media": 0.803125,
+      "acuracia_dp_folds": 0.1064285672672312,
+      "f1_macro_min_fold": 0.5277777777777778,
+      "f1_macro_max_fold": 1.0
+    },
+    "TF-IDF + Regressão Logística": {
+      "f1_macro_media": 0.7928571428571428,
+      "f1_macro_dp_folds": 0.10624395111203366,
+      "f1_macro_dp_repeticoes": 0.028243195623324623,
+      "acuracia_media": 0.8052083333333332,
+      "acuracia_dp_folds": 0.10115972484420643,
+      "f1_macro_min_fold": 0.5277777777777778,
+      "f1_macro_max_fold": 1.0
+    },
+    "TF-IDF + SVM linear": {
+      "f1_macro_media": 0.7895138888888888,
+      "f1_macro_dp_folds": 0.10755056860425596,
+      "f1_macro_dp_repeticoes": 0.029365969192331056,
+      "acuracia_media": 0.8020833333333333,
+      "acuracia_dp_folds": 0.1015291077584267,
+      "f1_macro_min_fold": 0.5222222222222223,
+      "f1_macro_max_fold": 1.0
+    },
+    "TF-IDF (1-2 gramas) + SVM linear": {
+      "f1_macro_media": 0.7928472222222223,
+      "f1_macro_dp_folds": 0.11165904392860161,
+      "f1_macro_dp_repeticoes": 0.03384809418472878,
+      "acuracia_media": 0.8072916666666666,
+      "acuracia_dp_folds": 0.10424476239174374,
+      "f1_macro_min_fold": 0.5222222222222223,
+      "f1_macro_max_fold": 1.0
+    },
+    "TF-IDF caracteres + SVM linear [bônus]": {
+      "f1_macro_media": 0.7928571428571429,
+      "f1_macro_dp_folds": 0.1158991734989403,
+      "f1_macro_dp_repeticoes": 0.03356325419261344,
+      "acuracia_media": 0.8104166666666666,
+      "acuracia_dp_folds": 0.10288798520721454,
+      "f1_macro_min_fold": 0.45,
+      "f1_macro_max_fold": 1.0
+    }
+  },
+  "cv_aninhada": {
+    "f1_macro_media": 0.7763988095238095,
+    "f1_macro_dp_folds": 0.11173230151531179,
+    "f1_macro_dp_repeticoes": 0.031060078901288153,
+    "acuracia_media": 0.7916666666666666,
+    "acuracia_dp_folds": 0.1070436048222094,
+    "f1_macro_min_fold": 0.4777777777777778,
+    "f1_macro_max_fold": 1.0,
+    "escolhas_internas": {
+      "LogisticRegression, ngram=(1, 2)": 8,
+      "ComplementNB, ngram=(1, 1)": 23,
+      "ComplementNB, ngram=(1, 2)": 27,
+      "LogisticRegression, ngram=(1, 1)": 4,
+      "LinearSVC, ngram=(1, 1)": 6,
+      "LinearSVC, ngram=(1, 2)": 12
+    }
+  },
+  "bonus_embeddings": {
+    "modelo_embeddings": "intfloat/multilingual-e5-base",
+    "f1_macro_media": 0.9078571428571429,
+    "f1_macro_dp_folds": 0.0938669988838775,
+    "acuracia_media": 0.9145833333333334
+  },
+  "modelo_final": "LogisticRegression (C=1), TF-IDF ngram=(1, 1)",
+  "termos_por_classe": {
+    "Atividade Econômica": [
+      "pib",
+      "industria",
+      "capacidade",
+      "nivel",
+      "trimestre",
+      "producao",
+      "cresceu",
+      "instalada"
+    ],
+    "Contas Públicas": [
+      "primario",
+      "deficit",
+      "governo",
+      "bilhoes",
+      "despesas",
+      "arrecadacao",
+      "tesouro",
+      "federal"
+    ],
+    "Inflação": [
+      "precos",
+      "ipca",
+      "indice",
+      "inflacao",
+      "consumidor",
+      "alimentos",
+      "consumidores",
+      "alta"
+    ],
+    "Mercado de Trabalho": [
+      "vagas",
+      "trabalho",
+      "trabalhadores",
+      "formais",
+      "caged",
+      "mil",
+      "salariais",
+      "saldo"
+    ],
+    "Política Monetária": [
+      "selic",
+      "copom",
+      "expectativas",
+      "monetaria",
+      "banco",
+      "politica",
+      "central",
+      "ciclo"
+    ],
+    "Setor Externo e Câmbio": [
+      "us",
+      "bilhoes",
+      "pais",
+      "exportacoes",
+      "importacoes",
+      "principais",
+      "petroleo",
+      "acumulado"
+    ]
+  },
+  "relatorio_por_classe_cv_aninhada": {
+    "Atividade Econômica": {
+      "precision": 0.5307692307692308,
+      "recall": 0.43125,
+      "f1-score": 0.47586206896551725,
+      "support": 160.0
+    },
+    "Contas Públicas": {
+      "precision": 0.92,
+      "recall": 0.8625,
+      "f1-score": 0.8903225806451613,
+      "support": 160.0
+    },
+    "Inflação": {
+      "precision": 0.705,
+      "recall": 0.88125,
+      "f1-score": 0.7833333333333333,
+      "support": 160.0
+    },
+    "Mercado de Trabalho": {
+      "precision": 0.81875,
+      "recall": 0.81875,
+      "f1-score": 0.81875,
+      "support": 160.0
+    },
+    "Política Monetária": {
+      "precision": 0.8342245989304813,
+      "recall": 0.975,
+      "f1-score": 0.899135446685879,
+      "support": 160.0
+    },
+    "Setor Externo e Câmbio": {
+      "precision": 0.9398496240601504,
+      "recall": 0.78125,
+      "f1-score": 0.8532423208191127,
+      "support": 160.0
+    },
+    "accuracy": 0.7916666666666666,
+    "macro avg": {
+      "precision": 0.7914322422933106,
+      "recall": 0.7916666666666666,
+      "f1-score": 0.7867742917415006,
+      "support": 960.0
+    },
+    "weighted avg": {
+      "precision": 0.7914322422933104,
+      "recall": 0.7916666666666666,
+      "f1-score": 0.7867742917415005,
+      "support": 960.0
+    }
+  },
+  "matriz_confusao_cv_aninhada": {
+    "classes": [
+      "Atividade Econômica",
+      "Contas Públicas",
+      "Inflação",
+      "Mercado de Trabalho",
+      "Política Monetária",
+      "Setor Externo e Câmbio"
+    ],
+    "matriz": [
+      [
+        69,
+        6,
+        40,
+        19,
+        19,
+        7
+      ],
+      [
+        16,
+        138,
+        0,
+        3,
+        2,
+        1
+      ],
+      [
+        16,
+        0,
+        141,
+        3,
+        0,
+        0
+      ],
+      [
+        9,
+        0,
+        19,
+        131,
+        1,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        1,
+        156,
+        0
+      ],
+      [
+        20,
+        3,
+        0,
+        3,
+        9,
+        125
+      ]
+    ]
+  }
+}
