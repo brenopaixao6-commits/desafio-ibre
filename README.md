@@ -16,7 +16,8 @@ git clone <este-repositório>
 cd <pasta>
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu   # versão só CPU (evita baixar CUDA)
+pip install -r requirements.txt    # versões fixadas: as mesmas que geraram os resultados abaixo
 
 python main.py                     # roda as 4 etapas em sequência (~2 min em CPU, sem contar o download)
 ```

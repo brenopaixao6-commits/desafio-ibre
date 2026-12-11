@@ -77,13 +77,13 @@ class BuscaLexical:
 def _imprimir(consulta: str, res: pd.DataFrame) -> None:
     print(f'\nConsulta: "{consulta}"')
     for r in res.itertuples():
-        print(f"  {r.posicao}. [{r.score:.4f}] (id {r.id}, {r.categoria or 'sem categoria'}) {r.titulo}")
+        print(f"  {r.posicao}. [{r.score:.4f}] (id {r.id}, {r.categoria if pd.notna(r.categoria) else 'sem categoria'}) {r.titulo}")
 
 
 def _tabela_md(res: pd.DataFrame) -> str:
     linhas = ["| # | Score | id | Categoria | Título |", "|---|---|---|---|---|"]
     for r in res.itertuples():
-        linhas.append(f"| {r.posicao} | {r.score:.4f} | {r.id} | {r.categoria or '—'} | {r.titulo} |")
+        linhas.append(f"| {r.posicao} | {r.score:.4f} | {r.id} | {r.categoria if pd.notna(r.categoria) else '—'} | {r.titulo} |")
     return "\n".join(linhas)
 
 

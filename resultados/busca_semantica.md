@@ -28,7 +28,7 @@ Modelo: `intfloat/multilingual-e5-base` — corpus: 60 notícias.
 |---|---|---|---|---|
 | 1 | 0.8855 | 48 | Atividade Econômica | Produção industrial recua 0,9% em abril e interrompe sequência de altas |
 | 2 | 0.8744 | 63 | Mercado de Trabalho | Indústria fecha vagas em dois meses seguidos, mostram dados do Caged |
-| 3 | 0.8501 | 42 | nan | IPA agropecuário recua e reduz pressão sobre os preços ao consumidor |
+| 3 | 0.8501 | 42 | — | IPA agropecuário recua e reduz pressão sobre os preços ao consumidor |
 
 **Baseline lexical (TF-IDF):**
 
@@ -45,14 +45,14 @@ Modelo: `intfloat/multilingual-e5-base` — corpus: 60 notícias.
 | # | Score | id | Categoria | Título |
 |---|---|---|---|---|
 | 1 | 0.8401 | 6 | Setor Externo e Câmbio | Real tem a maior desvalorização entre moedas emergentes em 2024 |
-| 2 | 0.8348 | 22 | nan | Dólar fecha acima de R$ 5,50 com aversão a risco no exterior |
+| 2 | 0.8348 | 22 | — | Dólar fecha acima de R$ 5,50 com aversão a risco no exterior |
 | 3 | 0.8303 | 24 | Setor Externo e Câmbio | Balança comercial tem superávit de US$ 8,3 bilhões em agosto |
 
 **Baseline lexical (TF-IDF):**
 
 | # | Score | id | Categoria | Título |
 |---|---|---|---|---|
-| 1 | 0.2199 | 22 | nan | Dólar fecha acima de R$ 5,50 com aversão a risco no exterior |
+| 1 | 0.2199 | 22 | — | Dólar fecha acima de R$ 5,50 com aversão a risco no exterior |
 | 2 | 0.1501 | 18 | Setor Externo e Câmbio | Exportações de petróleo batem recorde e ampliam presença do Brasil no mercado global |
 | 3 | 0.0863 | 7 | Setor Externo e Câmbio | Reservas internacionais sobem para US$ 361 bilhões após leilões do Banco Central |
 
@@ -63,7 +63,7 @@ Modelo: `intfloat/multilingual-e5-base` — corpus: 60 notícias.
 | # | Score | id | Categoria | Título |
 |---|---|---|---|---|
 | 1 | 0.8270 | 49 | Mercado de Trabalho | Rendimento médio real dos trabalhadores atinge o maior valor da série |
-| 2 | 0.8253 | 29 | nan | Número de trabalhadores por aplicativo passa de 1,7 milhão, aponta IBGE |
+| 2 | 0.8253 | 29 | — | Número de trabalhadores por aplicativo passa de 1,7 milhão, aponta IBGE |
 | 3 | 0.8208 | 7 | Setor Externo e Câmbio | Reservas internacionais sobem para US$ 361 bilhões após leilões do Banco Central |
 
 **Baseline lexical (TF-IDF):**
